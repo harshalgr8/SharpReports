@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SharpReports")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7acc62978db8e6b13d87e43881bd86f9a22f61f8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+934bc0512611109d06f106968ed79a395c6e856d")]
 [assembly: System.Reflection.AssemblyProductAttribute("SharpReports")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SharpReports")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
