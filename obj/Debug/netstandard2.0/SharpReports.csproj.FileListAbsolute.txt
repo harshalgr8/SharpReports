@@ -1,0 +1,11 @@
+D:\my_public_projects\SharpReports\SharpReports\bin\Debug\netstandard2.0\SharpReports.deps.json
+D:\my_public_projects\SharpReports\SharpReports\bin\Debug\netstandard2.0\SharpReports.dll
+D:\my_public_projects\SharpReports\SharpReports\bin\Debug\netstandard2.0\SharpReports.pdb
+D:\my_public_projects\SharpReports\SharpReports\obj\Debug\netstandard2.0\SharpReports.csproj.AssemblyReference.cache
+D:\my_public_projects\SharpReports\SharpReports\obj\Debug\netstandard2.0\SharpReports.GeneratedMSBuildEditorConfig.editorconfig
+D:\my_public_projects\SharpReports\SharpReports\obj\Debug\netstandard2.0\SharpReports.AssemblyInfoInputs.cache
+D:\my_public_projects\SharpReports\SharpReports\obj\Debug\netstandard2.0\SharpReports.AssemblyInfo.cs
+D:\my_public_projects\SharpReports\SharpReports\obj\Debug\netstandard2.0\SharpReports.csproj.CoreCompileInputs.cache
+D:\my_public_projects\SharpReports\SharpReports\obj\Debug\netstandard2.0\SharpReports.sourcelink.json
+D:\my_public_projects\SharpReports\SharpReports\obj\Debug\netstandard2.0\SharpReports.dll
+D:\my_public_projects\SharpReports\SharpReports\obj\Debug\netstandard2.0\SharpReports.pdb

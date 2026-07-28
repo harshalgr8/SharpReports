@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharpReports", "SharpReports.csproj", "{027AEE05-BB33-42FB-87E3-F92B5A6682C4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{027AEE05-BB33-42FB-87E3-F92B5A6682C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{027AEE05-BB33-42FB-87E3-F92B5A6682C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{027AEE05-BB33-42FB-87E3-F92B5A6682C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{027AEE05-BB33-42FB-87E3-F92B5A6682C4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82BE88CA-E0DD-4EE9-9B91-0DA47F714B45}
+	EndGlobalSection
+EndGlobal
